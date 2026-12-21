@@ -1,0 +1,6 @@
+{
+  "name": "Amazonía Ecuador — Turismo y Aventura",
+  "description": "Descubre la magia de la Amazonía ecuatoriana: Parque Nacional Yasuní, Ruta de las Cascadas en Baños y experiencias de cultura ancestral.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
